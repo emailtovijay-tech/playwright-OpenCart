@@ -1,0 +1,7 @@
+Exception occured while clicking 'Login link': Error: locator.textContent: Error: strict mode violation: getByText('Returning Customer') resolved to 2 elements:
+    1) <h2>Returning Customer</h2> aka getByRole('heading', { name: 'Returning Customer' })
+    2) <strong>I am a returning customer</strong> aka getByText('I am a returning customer')
+
+Call log:
+  - waiting for getByText('Returning Customer')
+

@@ -1,0 +1,247 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: AddToCartTest.spec.ts >> Verify Add Product to cart
+- Location: tests\AddToCartTest.spec.ts:5:5
+
+# Error details
+
+```
+Test timeout of 15000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - button "$ Currency " [ref=e7] [cursor=pointer]:
+        - strong [ref=e8]: $
+        - text: Currency
+        - generic [ref=e9]: 
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "" [ref=e13] [cursor=pointer]:
+            - /url: https://naveenautomationlabs.com/opencart/index.php?route=information/contact
+            - generic [ref=e14]: 
+          - text: "123456789"
+        - listitem [ref=e15]:
+          - link " My Account" [ref=e16] [cursor=pointer]:
+            - /url: https://naveenautomationlabs.com/opencart/index.php?route=account/account
+            - generic [ref=e17]: 
+            - text: My Account
+        - listitem [ref=e19]:
+          - link " Wish List (0)" [ref=e20] [cursor=pointer]:
+            - /url: https://naveenautomationlabs.com/opencart/index.php?route=account/wishlist
+            - generic [ref=e21]: 
+            - text: Wish List (0)
+        - listitem [ref=e22]:
+          - link " Shopping Cart" [ref=e23] [cursor=pointer]:
+            - /url: https://naveenautomationlabs.com/opencart/index.php?route=checkout/cart
+            - generic [ref=e24]: 
+            - text: Shopping Cart
+        - listitem [ref=e25]:
+          - link " Checkout" [ref=e26] [cursor=pointer]:
+            - /url: https://naveenautomationlabs.com/opencart/index.php?route=checkout/checkout
+            - generic [ref=e27]: 
+            - text: Checkout
+  - banner [ref=e28]:
+    - generic [ref=e30]:
+      - link "naveenopencart" [ref=e33] [cursor=pointer]:
+        - /url: https://naveenautomationlabs.com/opencart/index.php?route=common/home
+        - img "naveenopencart" [ref=e34]
+      - generic [ref=e36]:
+        - textbox "Search" [ref=e37]
+        - button "" [ref=e39] [cursor=pointer]:
+          - generic [ref=e40]: 
+      - generic [ref=e42]:
+        - button " 2 item(s) - $1,204.00" [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: 
+          - text: 2 item(s) - $1,204.00
+        - text:   
+  - navigation [ref=e46]:
+    - generic: 
+    - list [ref=e48]:
+      - listitem [ref=e49]:
+        - link "Desktops" [ref=e50] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/category&path=20
+      - listitem [ref=e51]:
+        - link "Laptops & Notebooks" [ref=e52] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/category&path=18
+      - listitem [ref=e53]:
+        - link "Components" [ref=e54] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/category&path=25
+      - listitem [ref=e55]:
+        - link "Tablets" [ref=e56] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/category&path=57
+      - listitem [ref=e57]:
+        - link "Software" [ref=e58] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/category&path=17
+      - listitem [ref=e59]:
+        - link "Phones & PDAs" [ref=e60] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/category&path=24
+      - listitem [ref=e61]:
+        - link "Cameras" [ref=e62] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/category&path=33
+      - listitem [ref=e63]:
+        - link "MP3 Players" [ref=e64] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/category&path=34
+  - generic [ref=e65]:
+    - list [ref=e66]:
+      - listitem [ref=e67]:
+        - link "" [ref=e68] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=common/home
+          - generic [ref=e69]: 
+      - listitem [ref=e70]:
+        - link "Shopping Cart" [ref=e71] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=checkout/cart
+    - generic [ref=e72]:
+      - generic [ref=e73]: 
+      - text: "Success: You have modified your shopping cart!"
+      - button "×" [ref=e74] [cursor=pointer]
+    - generic [ref=e75]:
+      - generic [ref=e76]: 
+      - text: Products marked with *** are not available in the desired quantity or not in stock!
+      - button "×" [ref=e77] [cursor=pointer]
+    - generic [ref=e79]:
+      - heading "Shopping Cart (0.00kg)" [level=1] [ref=e80]
+      - table [ref=e83]:
+        - rowgroup [ref=e84]:
+          - row "Image Product Name Model Quantity Unit Price Total" [ref=e85]:
+            - cell "Image" [ref=e86]
+            - cell "Product Name" [ref=e87]
+            - cell "Model" [ref=e88]
+            - cell "Quantity" [ref=e89]
+            - cell "Unit Price" [ref=e90]
+            - cell "Total" [ref=e91]
+        - rowgroup [ref=e92]:
+          - 'row "MacBook MacBook *** Reward Points: 1200 Product 16 2   $602.00 $1,204.00" [ref=e93]':
+            - cell "MacBook" [ref=e94]:
+              - link "MacBook" [ref=e95] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/product&product_id=43
+                - img "MacBook" [ref=e96]
+            - 'cell "MacBook *** Reward Points: 1200" [ref=e97]':
+              - link "MacBook" [ref=e98] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/product&product_id=43
+              - text: "***"
+              - text: "Reward Points: 1200"
+            - cell "Product 16" [ref=e99]
+            - cell "2  " [ref=e100]:
+              - generic [ref=e101]:
+                - textbox [ref=e102]: "2"
+                - generic [ref=e103]:
+                  - button "" [ref=e104] [cursor=pointer]:
+                    - generic [ref=e105]: 
+                  - button "" [ref=e106] [cursor=pointer]:
+                    - generic [ref=e107]: 
+            - cell "$602.00" [ref=e108]
+            - cell "$1,204.00" [ref=e109]
+      - heading "What would you like to do next?" [level=2] [ref=e110]
+      - paragraph [ref=e111]: Choose if you have a discount code or reward points you want to use or would like to estimate your delivery cost.
+      - generic [ref=e112]:
+        - heading "Use Coupon Code " [level=4] [ref=e115]:
+          - link "Use Coupon Code " [ref=e116] [cursor=pointer]:
+            - /url: "#collapse-coupon"
+            - text: Use Coupon Code
+            - generic [ref=e117]: 
+        - heading "Use Gift Certificate " [level=4] [ref=e120]:
+          - link "Use Gift Certificate " [ref=e121] [cursor=pointer]:
+            - /url: "#collapse-voucher"
+            - text: Use Gift Certificate
+            - generic [ref=e122]: 
+      - table [ref=e125]:
+        - rowgroup [ref=e126]:
+          - 'row "Sub-Total: $1,000.00" [ref=e127]':
+            - cell "Sub-Total:" [ref=e128]:
+              - strong [ref=e129]: "Sub-Total:"
+            - cell "$1,000.00" [ref=e130]
+          - 'row "Eco Tax (-2.00): $4.00" [ref=e131]':
+            - cell "Eco Tax (-2.00):" [ref=e132]:
+              - strong [ref=e133]: "Eco Tax (-2.00):"
+            - cell "$4.00" [ref=e134]
+          - 'row "VAT (20%): $200.00" [ref=e135]':
+            - cell "VAT (20%):" [ref=e136]:
+              - strong [ref=e137]: "VAT (20%):"
+            - cell "$200.00" [ref=e138]
+          - 'row "Total: $1,204.00" [ref=e139]':
+            - cell "Total:" [ref=e140]:
+              - strong [ref=e141]: "Total:"
+            - cell "$1,204.00" [ref=e142]
+      - generic [ref=e143]:
+        - link "Continue Shopping" [ref=e145] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=common/home
+        - link "Checkout" [ref=e147] [cursor=pointer]:
+          - /url: https://naveenautomationlabs.com/opencart/index.php?route=checkout/checkout
+  - contentinfo [ref=e148]:
+    - generic [ref=e149]:
+      - generic [ref=e150]:
+        - generic [ref=e151]:
+          - heading "Information" [level=5] [ref=e152]
+          - list [ref=e153]:
+            - listitem [ref=e154]:
+              - link "About Us" [ref=e155] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=information/information&information_id=4
+            - listitem [ref=e156]:
+              - link "Delivery Information" [ref=e157] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=information/information&information_id=6
+            - listitem [ref=e158]:
+              - link "Privacy Policy" [ref=e159] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=information/information&information_id=3
+            - listitem [ref=e160]:
+              - link "Terms & Conditions" [ref=e161] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=information/information&information_id=5
+        - generic [ref=e162]:
+          - heading "Customer Service" [level=5] [ref=e163]
+          - list [ref=e164]:
+            - listitem [ref=e165]:
+              - link "Contact Us" [ref=e166] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=information/contact
+            - listitem [ref=e167]:
+              - link "Returns" [ref=e168] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=account/return/add
+            - listitem [ref=e169]:
+              - link "Site Map" [ref=e170] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=information/sitemap
+        - generic [ref=e171]:
+          - heading "Extras" [level=5] [ref=e172]
+          - list [ref=e173]:
+            - listitem [ref=e174]:
+              - link "Brands" [ref=e175] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/manufacturer
+            - listitem [ref=e176]:
+              - link "Gift Certificates" [ref=e177] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=account/voucher
+            - listitem [ref=e178]:
+              - link "Affiliate" [ref=e179] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=affiliate/login
+            - listitem [ref=e180]:
+              - link "Specials" [ref=e181] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=product/special
+        - generic [ref=e182]:
+          - heading "My Account" [level=5] [ref=e183]
+          - list [ref=e184]:
+            - listitem [ref=e185]:
+              - link "My Account" [ref=e186] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=account/account
+            - listitem [ref=e187]:
+              - link "Order History" [ref=e188] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=account/order
+            - listitem [ref=e189]:
+              - link "Wish List" [ref=e190] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=account/wishlist
+            - listitem [ref=e191]:
+              - link "Newsletter" [ref=e192] [cursor=pointer]:
+                - /url: https://naveenautomationlabs.com/opencart/index.php?route=account/newsletter
+      - separator [ref=e193]
+      - paragraph [ref=e194]:
+        - text: Powered By
+        - link "OpenCart" [ref=e195] [cursor=pointer]:
+          - /url: http://www.opencart.com
+        - text: naveenopencart © 2026
+```
