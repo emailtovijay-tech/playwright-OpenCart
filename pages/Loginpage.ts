@@ -10,6 +10,7 @@ export class Login {
     private readonly textBoxPassword: Locator;
     private readonly btnLogin: Locator;
     private readonly linkChangePassword: Locator;
+    private readonly warningMessage:Locator;
 
     // Constructor
 
@@ -21,6 +22,7 @@ export class Login {
         this.textBoxPassword = page.locator("#input-password");
         this.btnLogin = page.locator("input[type=submit]");
         this.linkChangePassword = page.getByRole('link', { name: 'Change your password' });
+        this.warningMessage = page.locator(".alert-danger");
     }
 
     // Action method of each locator
@@ -37,6 +39,12 @@ export class Login {
 
     async loginConfirmation(): Promise<string | null> {
         return (await this.linkChangePassword.textContent())
+    }
+
+    async invalidLoginwarning(): Promise<string | null> 
+    {
+        return (await this.warningMessage.textContent())
+
     }
 
 

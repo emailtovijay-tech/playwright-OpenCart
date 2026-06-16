@@ -25,7 +25,7 @@ export default defineConfig({
     viewport: { width: 1200, height: 720 },
     ignoreHTTPSErrors: true,
     permissions: ['geolocation'],
-    
+    baseURL:'https://restful-booker.herokuapp.com'
 
   },
 

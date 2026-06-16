@@ -1,0 +1,18 @@
+[ 
+  { 
+    "email": "test@example.com", 
+    "password": "test123", 
+    "validity": "invalid" 
+  }, 
+  { 
+    "email": "invaliduser@example.com", 
+    "password": "wrongpassword", 
+    "validity": "invalid" 
+  } ,
+
+   { 
+    "email": "emailtovijay050390@gmail.com", 
+    "password": "Aloha@123", 
+    "validity": "valid" 
+  } 
+] 

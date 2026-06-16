@@ -7,8 +7,6 @@ export class AddProductToCart {
     private readonly searchBox: Locator;
     private readonly searchIcon: Locator;
     private readonly searchedText: Locator;
-    //  private readonly allsearchedProduct: Locator;
-    // private readonly productName:Locator;
     private readonly btnAddtocart: Locator
     private readonly addtocartMsg: Locator;
     private readonly btnCart: Locator;
@@ -24,8 +22,6 @@ export class AddProductToCart {
         this.searchBox = page.getByPlaceholder('Search')
         this.searchIcon = page.locator(".input-group-btn");
         this.searchedText = page.getByText("Search - Mac");
-        // this.allsearchedProduct = page.locator("product-thumb");
-        // this.productName = page.locator('a:has-text("MacBook")').first();
         this.btnAddtocart = page.locator(':text("ADD TO CART")').nth(0);
         this.addtocartMsg = page.getByText('Success: You have added MacBook to your shopping cart! ×');
         this.btnCart = page.locator("#cart");
