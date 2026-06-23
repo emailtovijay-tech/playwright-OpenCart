@@ -1,0 +1,23 @@
+APIResponse: 200 OK
+  Content-Length: 59420
+  Content-Type: application/json; charset=utf-8
+  Date: Sat, 13 Jun 2026 08:59:24 GMT
+  Etag: W/"e81c-dKkaAsyBmBTg9wiLiy9gqJAgsGw"
+  Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+  Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Mu0s9OQIWakYdKYO2q0Z3kBlGLGkN20%2BGissgr0ALb0%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1781341164"}],"max_age":3600}
+  Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Mu0s9OQIWakYdKYO2q0Z3kBlGLGkN20%2BGissgr0ALb0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1781341164"
+  Server: Heroku
+  Via: 1.1 heroku-router
+  X-Powered-By: Express
+{
+  'content-length': '59420',
+  'content-type': 'application/json; charset=utf-8',
+  date: 'Sat, 13 Jun 2026 08:59:24 GMT',
+  etag: 'W/"e81c-dKkaAsyBmBTg9wiLiy9gqJAgsGw"',
+  nel: '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}',
+  'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Mu0s9OQIWakYdKYO2q0Z3kBlGLGkN20%2BGissgr0ALb0%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1781341164"}],"max_age":3600}',
+  'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=Mu0s9OQIWakYdKYO2q0Z3kBlGLGkN20%2BGissgr0ALb0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1781341164"',
+  server: 'Heroku',
+  via: '1.1 heroku-router',
+  'x-powered-by': 'Express'
+}

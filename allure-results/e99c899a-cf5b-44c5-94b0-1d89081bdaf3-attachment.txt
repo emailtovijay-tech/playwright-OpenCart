@@ -1,0 +1,2 @@
+Featured product name: MacBook
+Success message:  Success: You have added MacBook to your wish list! ×
